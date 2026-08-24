@@ -15,7 +15,7 @@
     <div id="cv-content" class="p-4 sm:p-8 md:p-12">
       <Header
         name="WASITA MAHAPHANIT"
-        email="wasita.gr@dartmouth.edu"
+        email="wasita.mahaphanit@nyu.edu"
         website="https://wasita.space"
         github="https://github.com/wasita"
       />
