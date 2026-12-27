@@ -489,7 +489,7 @@
         <Honors
           info="COSMOS Travel Grant | $340"
           details="Computational Summer School on Modeling Social and Collective Behavior"
-          date="2025"
+          date="September 2025"
         />
         <Honors
           info="Travel Grant | $350"
