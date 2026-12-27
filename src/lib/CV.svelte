@@ -288,9 +288,7 @@
 
       <Section title="Conference Talks">
         <Presentations
-          twoAuthors={true}
           year="February 2027"
-          postWM="Chang, L.J."
           title="Are shared experiences blind? How conversation reveals shared moments."
           venue="Talk in the symposium “I’ve Been There: How Knowledge from Experience Supports Social Connection” at the Society for Personality & Social Psychology (SPSP) Annual Convention"
           location="Philadelphia, PA"
