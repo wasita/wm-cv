@@ -487,6 +487,11 @@
           date="September 2025"
         />
         <Honors
+          info="COSMOS Travel Grant | $340"
+          details="Computational Summer School on Modeling Social and Collective Behavior"
+          date="2025"
+        />
+        <Honors
           info="Travel Grant | $350"
           details="Dartmouth College | Dept. of Psychological & Brain Sciences (PBS)"
           date="July 2025"
