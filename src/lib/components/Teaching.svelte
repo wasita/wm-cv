@@ -29,7 +29,7 @@
     </div>
   </div>
   <div>
-    <p class="mt-1 text-black">
+    <div class="mt-1 text-black">
       {#if website}
         <p class="text-black">
           <a href={website} class="text-teal-400">{course}</a>
@@ -37,7 +37,7 @@
       {:else}
         {course}
       {/if}
-    </p>
+    </div>
     <p class="mt-1 text-sm text-black">Professor: {professor}</p>
   </div>
   {#if details.length > 0}
